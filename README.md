@@ -9,6 +9,7 @@ Una página web profesional para la organización "Patitas de Amor", dedicada al
 - Interfaz moderna con animaciones suaves
 - Paleta de colores atractiva y profesional
 - Tipografía clara y legible
+- Estadísticas destacadas con metas de familias felices y animales rescatados
 
 ### 💝 Sección de Donaciones
 - Información destacada del número de Nequi: **3054816449**
